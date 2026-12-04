@@ -1,14 +1,3 @@
-# Backend · Sistema de consultas terapéuticas
-
-API REST en **Python (Flask)** para consultantes, expedientes, sesiones y finanzas.
-Sigue la *Documentación técnica del servidor y los módulos* y el modelo de datos v1.0.
-
-| Componente | Elección | Por qué |
-|---|---|---|
-| Framework | Flask 3 | Sencillo, sin capa asíncrona; encaja con nginx + waitress |
-| Base de datos | **PostgreSQL** | Configurada con variables `DB_*` |
-| Acceso a datos | SQLAlchemy 2 + Alembic (Flask-Migrate) | Lo propuesto en la documentación |
-| Contraseñas | bcrypt | |
 | PDF | ReportLab | |
 | Servidor | waitress | Corre en Windows (la demo) y Linux |
 | Sesión | Cookie firmada `HttpOnly`, `SameSite=Lax` | El front y la API comparten origen detrás de nginx: no hay tokens que guardar en JS |
