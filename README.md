@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 | PDF | ReportLab | |
 | Servidor | waitress | Corre en Windows (la demo) y Linux |
 | Sesión | Cookie firmada `HttpOnly`, `SameSite=Lax` | El front y la API comparten origen detrás de nginx: no hay tokens que guardar en JS |
@@ -126,3 +127,22 @@ Nunca modificar la base a mano; siempre por migración.
 - Roles: hoy solo existen `terapeuta` y `admin`; no hay acceso para consultantes.
 - Límite de intentos de inicio de sesión, cifrado de campos clínicos y política de respaldos.
 - Integración automática con Google Meet/Calendar (segunda etapa).
+=======
+# consultas_terapeuticas
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
+>>>>>>> 5c8d13a6d41f3cdadf6d5ad4ad20b88515756f3a
